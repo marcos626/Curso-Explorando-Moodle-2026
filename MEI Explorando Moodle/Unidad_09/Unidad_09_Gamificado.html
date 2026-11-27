@@ -130,7 +130,7 @@
       <span class="badge badge-blue">Wheatstone · Kirchhoff · Kelvin</span>
       <span class="badge badge-green">Maxwell · Sauty-Wien · Heaviside</span>
       <span class="badge badge-gray">Ampliación: Hay · Schering · Wien</span>
-      <span class="badge badge-yellow">TP Nº 9</span>
+      <span class="badge badge-yellow">Ejercicios</span>
     </div>
   </div>
 </div>
@@ -144,7 +144,7 @@
     <button class="tab-btn rounded-lg px-4 py-2 text-sm font-semibold" onclick="switchTab('tab-kelvin')">Kirchhoff & Kelvin</button>
     <button class="tab-btn rounded-lg px-4 py-2 text-sm font-semibold" onclick="switchTab('tab-ca')">Puentes de CA</button>
     <button class="tab-btn rounded-lg px-4 py-2 text-sm font-semibold" onclick="switchTab('tab-b24a')">B24A + AL5401</button>
-    <button class="tab-btn rounded-lg px-4 py-2 text-sm font-semibold" onclick="switchTab('tab-tp')">TP Nº 9</button>
+    <button class="tab-btn rounded-lg px-4 py-2 text-sm font-semibold" onclick="switchTab('tab-tp')">Ejercicios</button>
   </div>
 </div>
 
@@ -990,17 +990,17 @@
   <div data-quiz="tab-b24a"></div>
 </div>
 
-<!-- =================== TAB 7: TP Nº 9 =================== -->
+<!-- =================== TAB 7: EJERCICIOS =================== -->
 <div id="tab-tp" class="tab-content max-w-6xl mx-auto px-3 mb-8">
   <div class="card overflow-hidden mb-4">
     <div class="section-header">
-      <h2 class="text-lg font-bold">Trabajo Práctico Nº 9 — Puentes de medida</h2>
+      <h2 class="text-lg font-bold">Ejercicios de laboratorio</h2>
       <p class="text-sm opacity-80 mt-1">Medición de resistencias por métodos de cero. Puente de Wheatstone. Puente de Murray.</p>
     </div>
     <div class="p-5 grid grid-cols-1 lg:grid-cols-3 gap-4 text-sm">
-      <div class="info-box lg:col-span-2"><strong>Objetivos:</strong> diferenciar los métodos de medición y adquirir habilidades para el equilibrio de puentes. <strong>Equipamiento:</strong> puente de Wheatstone comercial, puente B24A, detector de cero AL5401, voltímetro analógico y voltímetro digital.</div>
+      <div class="info-box lg:col-span-2"><strong>Objetivos:</strong> diferenciar los métodos de medición y adquirir habilidades para el equilibrio de puentes. <strong>Equipamiento:</strong> puente de Wheatstone Normameter R1 (NORMA), puente B24A, detector de cero AL5401, voltímetro analógico y voltímetro digital.</div>
       <div class="space-y-1">
-        <div class="flow-step">1. Medir una resistencia con el puente comercial</div>
+        <div class="flow-step">1. Medir una resistencia con el Normameter R1</div>
         <div class="flow-step">2. Medir la misma con B24A + AL5401 (modo W)</div>
         <div class="flow-step">3. Comparar capacitores en CA (modo Murray)</div>
       </div>
@@ -1009,7 +1009,7 @@
 
   <div class="card overflow-hidden mb-4">
     <div class="section-header">
-      <h2 class="text-lg font-bold">Práctico de laboratorio — Tabla de resistencias</h2>
+      <h2 class="text-lg font-bold">Tabla de resistencias</h2>
       <p class="text-sm opacity-80 mt-1">Cargá las lecturas: la tabla calcula Rx en cada instrumento, la exactitud y la diferencia con el multímetro.</p>
     </div>
     <div class="p-5">
@@ -1026,7 +1026,7 @@
         <button onclick="exportLabCSV()" class="bg-green-600 hover:bg-green-700 text-white text-xs font-bold px-3 py-2 rounded-lg">Exportar CSV</button>
         <button onclick="clearLab()" class="bg-gray-200 hover:bg-gray-300 text-gray-700 text-xs font-bold px-3 py-2 rounded-lg">Limpiar tabla</button>
       </div>
-      <div class="info-box text-xs mt-3"><strong>Pregunta del TP:</strong> ¿para qué valores de resistencia es más precisa la medición con puentes que con multímetros digitales y analógicos? Pista: mirá la exactitud del multímetro en sus rangos extremos y la tabla de exactitud del B24A.</div>
+      <div class="info-box text-xs mt-3"><strong>Pregunta de los ejercicios:</strong> ¿para qué valores de resistencia es más precisa la medición con puentes que con multímetros digitales y analógicos? Pista: mirá la exactitud del multímetro en sus rangos extremos y la tabla de exactitud del B24A.</div>
     </div>
   </div>
 
@@ -1068,7 +1068,7 @@
   <div class="card p-4 text-center text-sm text-gray-500">
     <div class="font-semibold text-gray-700 mb-1">Medidas Electrónicas I · UTN Facultad Regional La Rioja</div>
     <div>Titular: Ing. Walter Sotomayor · JTP: Ing. Federico Miskoski · Auxiliar: Ing. Marcos Santillán</div>
-    <div>Guía de Estudios Unidad 9 · Trabajo Práctico Nº 9. Año 2026</div>
+    <div>Guía de Estudios Unidad 9 · Ejercicios de laboratorio. Año 2026</div>
     <div class="mt-1 text-xs">Material didáctico gamificado. Los simuladores usan modelos simplificados con fines didácticos.</div>
   </div>
 </div>
@@ -2194,7 +2194,7 @@ function drawSync() {
 }
 
 // =============================================
-// TAB 7: TP — TABLAS DE LABORATORIO
+// TAB 7: EJERCICIOS — TABLAS DE LABORATORIO
 // =============================================
 var labRows = [], capRows = [];
 function buildLab() {
@@ -2263,7 +2263,7 @@ function exportLabCSV() {
     var o = labCalc(r);
     t += [csvCell(r.n), csvCell(r.A), csvCell(r.B), numCsv(o.n, 4), numCsv(o.na, 1), csvCell(r.rho), csvCell(r.R), numCsv(o.b, 4), csvCell(o.ba), csvCell(r.M), numCsv(o.d1, 3), numCsv(o.d2, 3)].join(';') + '\n';
   });
-  download('TP9_resistencias.csv', t);
+  download('U9_Ejercicios_resistencias.csv', t);
 }
 function exportCapCSV() {
   var t = 'Capacitor;CE [uF];r;R [Ohm];Cx [uF];Capacimetro [uF];Diferencia [%]\n';
@@ -2271,7 +2271,7 @@ function exportCapCSV() {
     var o = capCalc(r);
     t += [csvCell(r.n), csvCell(r.CE), csvCell(r.r), csvCell(r.R), numCsv(o.x, 4), csvCell(r.M), numCsv(o.d, 2)].join(';') + '\n';
   });
-  download('TP9_capacitores.csv', t);
+  download('U9_Ejercicios_capacitores.csv', t);
 }
 
 // =============================================
@@ -2416,7 +2416,7 @@ var quizData = {
       ans: 1, exp: 'Fuente y detector se invierten en sincronismo: la aguja indica hacia qué lado está desequilibrado el puente. Con 800 Hz y auricular sólo se oía un mínimo sin signo.' }
   ],
   'tab-tp': [
-    { q: 'En el TP, ¿cómo se calcula C<sub>X</sub> con el B24A en modo Murray?',
+    { q: 'En los ejercicios de laboratorio, ¿cómo se calcula C<sub>X</sub> con el B24A en modo Murray?',
       opts: ['$C_X = C_E \\cdot r / R$', '$C_X = C_E \\cdot R / r$', '$C_X = C_E + R/r$', '$C_X = R \\cdot r / C_E$'],
       ans: 1, exp: 'Con C<sub>E</sub> entre X2 y T y C<sub>X</sub> entre X1 y T, en el equilibrio $C_X = C_E\\,R/r$.' },
     { q: '¿Para qué valores es más ventajoso el puente frente a un multímetro?',
